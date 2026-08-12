@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#183f91" />
+    <meta name="description" content="La Vista Cafe — thoughtful coffee, bright plates and time well spent. Cafe details are easy-to-edit placeholders." />
+    <meta property="og:title" content="La Vista Cafe" />
+    <meta property="og:description" content="Come for the coffee. Stay for the view." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="./assets/images/hero-courtyard.webp" />
+    <title>La Vista Cafe | Coffee, Food & Beautiful Moments</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="preload" as="image" href="./assets/images/hero-courtyard.webp" />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="loader" aria-hidden="true">
+      <div class="loader__sun"><span>LV</span></div>
+      <p>Good days start here</p>
+    </div>
+
+    <header class="header" data-header>
+      <a class="brand" href="#home" aria-label="La Vista Cafe home">
+        <span class="brand__sun" aria-hidden="true"></span>
+        <span><strong>LA VISTA</strong><small>CAFE · GOOD COMPANY</small></span>
+      </a>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#story">Our story</a>
+        <a href="#menu">Menu</a>
+        <a href="#experience">Experience</a>
+        <a href="#gallery">Gallery</a>
+      </nav>
+
+      <a class="visit-link" href="#visit">Plan a visit <span>↗</span></a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu" data-menu-toggle>
+        <span></span><span></span>
+      </button>
+
+      <div class="mobile-menu" id="mobile-menu" data-mobile-menu>
+        <p>La Vista / Navigate</p>
+        <nav aria-label="Mobile navigation">
+          <a href="#story"><i>01</i>Our story</a>
+          <a href="#menu"><i>02</i>Menu</a>
+          <a href="#experience"><i>03</i>Experience</a>
+          <a href="#gallery"><i>04</i>Gallery</a>
+          <a href="#visit"><i>05</i>Visit us</a>
+        </nav>
+        <small>Bright coffee · Fresh food · Easy hours</small>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="hero__image">
+          <img src="./assets/images/hero-courtyard.webp" alt="Sunlit Mediterranean-inspired cafe courtyard with cream arches and blue details" width="1792" height="1024" />
+          <div class="hero__image-tag"><span>Open the day</span><i>01 / 05</i></div>
+        </div>
+
+        <div class="hero__card">
+          <p class="kicker"><span></span>Welcome to La Vista</p>
+          <h1 id="hero-title">Come for<br />the coffee.<br /><em>Stay for the view.</em></h1>
+          <div class="hero__bottom">
+            <p>A bright neighbourhood cafe concept for thoughtful brews, colourful plates and conversations that deserve a little more time.</p>
+            <div class="hero__actions">
+              <a class="pill pill--blue" href="#menu">See the menu <span>↓</span></a>
+              <a class="text-link" href="#story">Meet La Vista</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__mini">
+          <span>Today at La Vista</span>
+          <strong>Sunlight, coffee<br />& something fresh.</strong>
+        </div>
+      </section>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <span>ESPRESSO</span><i>☼</i><span>BRUNCH</span><i>☼</i><span>BAKES</span><i>☼</i><span>CONVERSATIONS</span><i>☼</i><span>GOOD VIEWS</span><i>☼</i>
+          <span>ESPRESSO</span><i>☼</i><span>BRUNCH</span><i>☼</i><span>BAKES</span><i>☼</i><span>CONVERSATIONS</span><i>☼</i><span>GOOD VIEWS</span><i>☼</i>
+        </div>
+      </div>
+
+      <section class="story section" id="story" aria-labelledby="story-title">
+        <div class="section-label reveal"><span>01</span><p>The La Vista point of view</p><i>Made for the everyday escape</i></div>
+        <div class="story__grid">
+          <div class="story__title reveal">
+            <span class="sun-doodle" aria-hidden="true">☼</span>
+            <h2 id="story-title">A little pause<br />with a <em>better view.</em></h2>
+          </div>
+          <div class="story__copy reveal" data-delay="100">
+            <p class="lead">La Vista is imagined as the kind of cafe that makes an ordinary day feel lighter.</p>
+            <p>We bring together careful coffee, bright all-day food and a warm, open atmosphere. Come for a quick cup, settle into a long lunch, work through an idea or simply watch the afternoon pass.</p>
+            <a class="text-link" href="#experience">What makes it special</a>
+          </div>
+        </div>
+        <div class="story__notes">
+          <article class="reveal"><span>01</span><h3>Thoughtful brews</h3><p>Classic espresso, slow coffee and chilled favourites made with attention.</p></article>
+          <article class="reveal" data-delay="80"><span>02</span><h3>Food with colour</h3><p>Fresh comfort plates that feel familiar, lively and easy to share.</p></article>
+          <article class="reveal" data-delay="160"><span>03</span><h3>Room to breathe</h3><p>A relaxed setting for mornings, meetings and everything in between.</p></article>
+        </div>
+      </section>
+
+      <section class="experience" id="experience" aria-labelledby="experience-title">
+        <div class="experience__intro section">
+          <div class="section-label section-label--light reveal"><span>02</span><p>The experience</p><i>Three reasons to stay longer</i></div>
+          <div class="experience__heading">
+            <h2 id="experience-title" class="reveal">Made to feel<br /><em>like a holiday.</em></h2>
+            <p class="reveal" data-delay="100">Bright flavours, easy comfort and spaces that hold the mood from the first coffee to the last conversation.</p>
+          </div>
+        </div>
+        <div class="arches">
+          <article class="arch-card arch-card--sun reveal">
+            <div class="arch-card__icon">☼</div><span>01 / Morning</span><h3>Start bright</h3><p>Fresh coffee, warm bakes and breakfast made for unrushed beginnings.</p>
+          </article>
+          <article class="arch-card arch-card--image reveal" data-delay="90">
+            <img src="./assets/images/interior-arches.webp" alt="Cream arched cafe interior with cobalt blue tiled counter" loading="lazy" width="1024" height="1365" />
+            <div><span>02 / The room</span><h3>Find your corner</h3></div>
+          </article>
+          <article class="arch-card arch-card--clay reveal" data-delay="180">
+            <div class="arch-card__icon">✦</div><span>03 / Evening</span><h3>Stay awhile</h3><p>Share a plate, order one more drink and let the plans happen naturally.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="menu-section section" id="menu" aria-labelledby="menu-title">
+        <div class="section-label reveal"><span>03</span><p>From the kitchen & bar</p><i>Editable sample menu</i></div>
+        <div class="menu-heading">
+          <h2 id="menu-title" class="reveal">Pick your<br /><em>kind of day.</em></h2>
+          <div class="menu-heading__aside reveal" data-delay="100">
+            <p>This menu is ready for La Vista's real items and prices. Every placeholder is easy to find and replace.</p>
+            <small>Prices intentionally shown as editable placeholders.</small>
+          </div>
+        </div>
+
+        <div class="menu-tabs reveal" role="tablist" aria-label="Menu categories">
+          <button class="is-active" role="tab" aria-selected="true" data-tab="coffee"><span>01</span>Coffee</button>
+          <button role="tab" aria-selected="false" data-tab="coolers"><span>02</span>Coolers</button>
+          <button role="tab" aria-selected="false" data-tab="plates"><span>03</span>Plates</button>
+          <button role="tab" aria-selected="false" data-tab="sweet"><span>04</span>Sweet</button>
+        </div>
+
+        <div class="menu-content reveal" data-delay="80">
+          <div class="menu-image"><img src="./assets/images/table-spread.webp" alt="Colourful cafe table with coffee, croissant and fresh plates" loading="lazy" width="1536" height="1024" /><span>Made for the table</span></div>
+          <div class="menu-panels">
+            <div class="menu-panel is-active" role="tabpanel" data-panel="coffee">
+              <article><div><h3>House Espresso</h3><p>Rich · balanced · everyday favourite</p></div><span>[EDIT PRICE]</span></article>
+              <article><div><h3>Flat White</h3><p>Double shot · silky milk</p></div><span>[EDIT PRICE]</span></article>
+              <article><div><h3>Sea-Salt Caramel Latte</h3><p>Espresso · caramel · soft salt finish</p></div><span>[EDIT PRICE]</span></article>
+              <article><div><h3>Hand-Brewed Coffee</h3><p>Ask for today's bean</p></div><span>[EDIT PRICE]</span></article>
+            </div>
+            <div class="menu-panel" role="tabpanel" data-panel="coolers" hidden>
+              <article><div><h3>Citrus Cold Brew</h3><p>Cold brew · orange · sparkling finish</p></div><span>[EDIT PRICE]</span></article>
+              <article><div><h3>Blueberry Fizz</h3><p>Blueberry · lime · soda</p></div><span>[EDIT PRICE]</span></article>
+              <article><div><h3>Iced Matcha Cloud</h3><p>Matcha · milk · vanilla foam</p></div><span>[EDIT PRICE]</span></article>
+              <article><div><h3>Peach Iced Tea</h3><p>Black tea · peach · lemon</p></div><span>[EDIT PRICE]</span></article>
+            </div>
+            <div class="menu-panel" role="tabpanel" data-panel="plates" hidden>
+              <article><div><h3>Garden Focaccia</h3><p>Grilled vegetables · pesto · soft cheese</p></div><span>[EDIT PRICE]</span></article>
+              <article><div><h3>La Vista Breakfast</h3><p>Toasts · roasted vegetables · cafe sides</p></div><span>[EDIT PRICE]</span></article>
+              <article><div><h3>Creamy Pink Pasta</h3><p>Tomato · cream · herbs</p></div><span>[EDIT PRICE]</span></article>
+              <article><div><h3>Sunshine Bowl</h3><p>Seasonal vegetables · grains · house dressing</p></div><span>[EDIT PRICE]</span></article>
+            </div>
+            <div class="menu-panel" role="tabpanel" data-panel="sweet" hidden>
+              <article><div><h3>Pistachio Croissant</h3><p>Flaky pastry · pistachio filling</p></div><span>[EDIT PRICE]</span></article>
+              <article><div><h3>Basque Cheesecake</h3><p>Caramelised top · creamy centre</p></div><span>[EDIT PRICE]</span></article>
+              <article><div><h3>Tiramisu Cup</h3><p>Coffee · cocoa · mascarpone</p></div><span>[EDIT PRICE]</span></article>
+              <article><div><h3>Chocolate Sea-Salt Cookie</h3><p>Dark chocolate · soft centre</p></div><span>[EDIT PRICE]</span></article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="signature" aria-labelledby="signature-title">
+        <div class="signature__image"><img src="./assets/images/table-spread.webp" alt="La Vista sample signature coffee and food spread" loading="lazy" width="1536" height="1024" /></div>
+        <div class="signature__copy">
+          <p class="kicker kicker--light"><span></span>Signature mood</p>
+          <h2 id="signature-title">One table.<br />A little bit<br /><em>of everything.</em></h2>
+          <p>The best way to experience La Vista is together: something cold, something warm, a plate to share and no reason to rush.</p>
+          <a class="pill pill--cream" href="#visit">Plan a visit <span>↗</span></a>
+        </div>
+      </section>
+
+      <section class="space section" aria-labelledby="space-title">
+        <div class="section-label reveal"><span>04</span><p>The space</p><i>Sun to shade, work to weekend</i></div>
+        <div class="space__heading">
+          <h2 id="space-title" class="reveal">There is a corner<br /><em>for every plan.</em></h2>
+          <p class="reveal" data-delay="100">Solo coffee, a team catch-up, family brunch or an evening with friends—the room changes with you.</p>
+        </div>
+        <figure class="space__visual reveal-image">
+          <img src="./assets/images/interior-arches.webp" alt="Warm architectural cafe interior with arches and blue tiled details" loading="lazy" width="1024" height="1365" />
+          <figcaption><span>La Vista / The room</span><strong>Light moves.<br />Good time stays.</strong></figcaption>
+        </figure>
+        <div class="space__moments">
+          <article class="reveal"><span>8:30</span><h3>Quiet starts</h3><p>Coffee, breakfast and a clear table.</p></article>
+          <article class="reveal" data-delay="60"><span>12:30</span><h3>Lunch energy</h3><p>Bright plates and plans in progress.</p></article>
+          <article class="reveal" data-delay="120"><span>4:30</span><h3>Afternoon pause</h3><p>Iced drinks, bakes and a softer pace.</p></article>
+          <article class="reveal" data-delay="180"><span>8:00</span><h3>Easy evenings</h3><p>Good food and conversations that stretch.</p></article>
+        </div>
+      </section>
+
+      <section class="gallery section" id="gallery" aria-labelledby="gallery-title">
+        <div class="section-label section-label--light reveal"><span>05</span><p>La Vista in frames</p><i>Tap any image to open</i></div>
+        <div class="gallery__heading">
+          <h2 id="gallery-title" class="reveal">A good day,<br /><em>from every angle.</em></h2>
+          <p class="reveal" data-delay="100">Original concept imagery for this website. Replace it with real La Vista photography whenever it is ready.</p>
+        </div>
+        <div class="gallery__grid">
+          <button class="gallery-item gallery-item--a reveal-image" data-gallery="0"><img src="./assets/images/hero-courtyard.webp" alt="Sunlit La Vista concept courtyard" loading="lazy" /><span>Morning outside</span></button>
+          <button class="gallery-item gallery-item--b reveal-image" data-gallery="1"><img src="./assets/images/interior-arches.webp" alt="La Vista concept cafe interior" loading="lazy" /><span>Inside the arches</span></button>
+          <button class="gallery-item gallery-item--c reveal-image" data-gallery="2"><img src="./assets/images/table-spread.webp" alt="Coffee and food on a colourful table" loading="lazy" /><span>Made to share</span></button>
+          <button class="gallery-item gallery-item--d reveal-image" data-gallery="3"><img src="./assets/images/hero-courtyard.webp" alt="Cream arches and blue cafe details" loading="lazy" /><span>Blue & sunshine</span></button>
+          <button class="gallery-item gallery-item--e reveal-image" data-gallery="4"><img src="./assets/images/table-spread.webp" alt="Cafe drinks and pastries in natural light" loading="lazy" /><span>Table stories</span></button>
+        </div>
+      </section>
+
+      <section class="voices section" aria-labelledby="voices-title">
+        <div class="section-label reveal"><span>06</span><p>Guest notes</p><i>Sample content to replace</i></div>
+        <div class="voices__layout">
+          <div><h2 id="voices-title" class="reveal">What the table<br /><em>might say.</em></h2><p class="voices__note reveal">These are transparent sample testimonials—not claims about real customers. Replace them with verified reviews before publishing.</p></div>
+          <div class="voice-list">
+            <blockquote class="reveal"><div>★★★★★</div><p>“The kind of place that works just as well for a quiet coffee as it does for a long brunch.”</p><footer>Sample review · Replace before launch</footer></blockquote>
+            <blockquote class="reveal"><div>★★★★★</div><p>“Bright, relaxed and easy to settle into. The menu feels made for sharing.”</p><footer>Sample review · Replace before launch</footer></blockquote>
+            <blockquote class="reveal"><div>★★★★★</div><p>“A thoughtful space with a warm mood—and the sort of coffee you remember.”</p><footer>Sample review · Replace before launch</footer></blockquote>
+          </div>
+        </div>
+      </section>
+
+      <section class="visit section" id="visit" aria-labelledby="visit-title">
+        <div class="section-label reveal"><span>07</span><p>Come by</p><i>Details ready to edit</i></div>
+        <div class="visit__grid">
+          <div class="visit__copy">
+            <h2 id="visit-title" class="reveal">Meet us<br /><em>at La Vista.</em></h2>
+            <p class="visit__intro reveal">Add the cafe's verified location and contact details below before publishing.</p>
+            <dl class="visit__details reveal">
+              <div><dt>Address</dt><dd>[EXACT CAFE ADDRESS]<br />[CITY], Gujarat, India</dd></div>
+              <div><dt>Phone</dt><dd><a href="tel:+910000000000">[CAFE PHONE NUMBER]</a></dd></div>
+              <div><dt>Email</dt><dd><a href="mailto:hello@example.com">[CAFE EMAIL]</a></dd></div>
+              <div><dt>Hours</dt><dd>[OPENING HOURS]</dd></div>
+            </dl>
+            <div class="visit__actions reveal"><a class="pill pill--blue" href="https://maps.google.com" target="_blank" rel="noreferrer">Get directions <span>↗</span></a><a class="text-link" href="tel:+910000000000">Call the cafe</a></div>
+          </div>
+          <div class="map-card reveal">
+            <div class="map-card__sun">☼</div>
+            <div class="map-card__route"><span></span><i></i><span></span></div>
+            <div class="map-card__pin"><span>LV</span><p>Your next coffee<br />starts here.</p></div>
+            <small>Replace with Google Maps embed</small>
+          </div>
+        </div>
+      </section>
+
+      <section class="closing">
+        <img src="./assets/images/hero-courtyard.webp" alt="Warm La Vista cafe courtyard at golden hour" loading="lazy" />
+        <div class="closing__shade"></div>
+        <div class="closing__copy reveal">
+          <span>See you at La Vista</span>
+          <h2>Save a little<br />time for <em>the good part.</em></h2>
+          <div><a class="pill pill--cream" href="#visit">Visit us <span>↗</span></a><a class="text-link text-link--light" href="mailto:hello@example.com">Contact the cafe</a></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__top">
+        <a class="brand brand--footer" href="#home"><span class="brand__sun"></span><span><strong>LA VISTA</strong><small>CAFE · GOOD COMPANY</small></span></a>
+        <p>Thoughtful coffee, bright plates<br />and time well spent.</p>
+      </div>
+      <div class="footer__grid">
+        <div><h3>Explore</h3><a href="#story">Our story</a><a href="#menu">Menu</a><a href="#experience">Experience</a><a href="#gallery">Gallery</a></div>
+        <div><h3>Visit</h3><p>[EXACT CAFE ADDRESS]</p><p>[CITY], Gujarat, India</p><p>[OPENING HOURS]</p></div>
+        <div><h3>Contact</h3><a href="tel:+910000000000">[CAFE PHONE NUMBER]</a><a href="mailto:hello@example.com">[CAFE EMAIL]</a><a href="#">Instagram</a></div>
+        <div class="footer__sun"><span>☼</span><p>Good coffee.<br />Good view.</p></div>
+      </div>
+      <div class="footer__bottom"><p>© <span data-year></span> La Vista Cafe</p><p>Developed By Aditya Savaliya and Vatsal Vora</p><a href="#home">Back to top ↑</a></div>
+    </footer>
+
+    <div class="lightbox" hidden data-lightbox role="dialog" aria-modal="true" aria-label="Gallery image viewer">
+      <button class="lightbox__close" data-lightbox-close aria-label="Close gallery">×</button>
+      <button class="lightbox__arrow" data-lightbox-prev aria-label="Previous image">←</button>
+      <figure><img src="" alt="" data-lightbox-image /><figcaption data-lightbox-caption></figcaption></figure>
+      <button class="lightbox__arrow" data-lightbox-next aria-label="Next image">→</button>
+    </div>
+
+    <script src="./js/main.js"></script>
+  </body>
+</html>
